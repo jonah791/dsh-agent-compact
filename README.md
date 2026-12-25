@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/jonah791/dsh-agent-compact"><img src="https://img.shields.io/badge/version-0.2.1-blue" alt="version"></a>
-  <img src="https://img.shields.io/badge/License-MIT-green" alt="license">
+  <img src="https://img.shields.io/badge/License-PolyForm_Noncommercial_1.0.0-orange" alt="license">
   <img src="https://img.shields.io/badge/tests-65%20passed-brightgreen" alt="tests">
 </p>
 
@@ -162,7 +162,7 @@ npm test        # tsc -p tsconfig.json && node --test "tests/*.test.mjs"
 
 ## License
 
-MIT © jonah791
+PolyForm Noncommercial License 1.0.0 © jonah791
 
 ---
 
